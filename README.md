@@ -21,10 +21,26 @@ Pembelajaran terawasi memetakan fitur ke target berlabel untuk klasifikasi atau 
 
 Contoh juga menunjukkan pentingnya penskalaan berdasarkan data latih, perbedaan decision function dan probabilitas, serta klasifikasi multikelas. Beberapa contoh disesuaikan untuk pustaka modern dan CPU; grafik MLP inisialisasi menggunakan dua lapisan berisi 20 neuron, bukan 100 pada sumber. Peringatan konvergensi berarti optimisasi belum tentu mencapai toleransi.
 
+## Bab 3 — Unsupervised Learning and Preprocessing
+
+[Notebook reproduksi](03_Unsupervised_Learning_Reproduksi.ipynb)
+
+Preprocessing mempelajari skala dari data latih agar evaluasi tidak bocor. PCA merangkum variasi, NMF membentuk representasi aditif nonnegatif, dan t-SNE memvisualisasikan kedekatan lokal. Bab ini juga membandingkan K-Means, clustering aglomeratif, dan DBSCAN serta metrik evaluasi seperti ARI.
+
+Contoh NMF wajah disederhanakan untuk CPU: citra diperkecil dan model dilatih pada 120 wajah. Hasilnya tidak identik dengan buku; peringatan konvergensi menunjukkan batas iterasi tercapai sebelum toleransi.
+
+## Bab 4 — Representing Data and Feature Engineering
+
+[Notebook reproduksi](04_Representing_Data_Feature_Engineering_Reproduksi.ipynb)
+
+Bab ini membahas one-hot encoding, binning, interaksi dan fitur polinomial, transformasi nonlinear, seleksi fitur, serta contoh data deret waktu. Transformasi harus dipelajari pada data latih dan diterapkan konsisten pada data uji.
+
+Contoh polinomial menggunakan dataset diabetes sebagai pengganti Boston yang dihapus dari scikit-learn modern, sehingga hasilnya berbeda dari buku. API encoder disesuaikan; peringatan konvergensi pada beberapa model perlu diperhatikan.
+
 ## Menjalankan notebook
 
-Buka notebook melalui tautan di atas atau tombol Open in Colab, lalu jalankan sel dari atas ke bawah pada runtime Python 3. Bab 2 memasang `mglearn` dari PyPI di sel persiapan. Contoh diuji pada CPU; versi pustaka dan inisialisasi dapat memengaruhi hasil.
+Buka notebook melalui tautan di atas atau tombol Open in Colab, lalu jalankan sel dari atas ke bawah pada runtime Python 3. Bab 2–4 memasang `mglearn` dari PyPI di sel persiapan. Contoh diuji pada CPU; versi pustaka dan inisialisasi dapat memengaruhi hasil.
 
 ## Status
 
-Bab 1–2 telah direproduksi dan diuji. Bab 3–4 berikutnya; Bab 5–8 belum dikerjakan.
+Bab 1–4 telah direproduksi dan diuji. Bab 5–8 di luar lingkup saat ini.
